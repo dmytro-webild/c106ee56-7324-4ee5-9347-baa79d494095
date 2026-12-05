@@ -6,14 +6,12 @@ import AboutRingStatement from "@/components/sections/about/AboutRingStatement";
 import ProductCardTiers from "@/components/sections/product/ProductCardTiers";
 import TestimonialRingQuotes from "@/components/sections/testimonial/TestimonialRingQuotes";
 import ContactRingForm from "@/components/sections/contact/ContactRingForm";
-import LoaderRingCounter from "@/components/loaders/LoaderRingCounter";
+import CinematicIntro from "@/components/loaders/CinematicIntro";
 
 export default function HomePage() {
   return (
     <>
-      <LoaderRingCounter
-        brand="Blisstherapy"
-      />
+      <CinematicIntro />
 
       <div id="home" data-webild-section="HeroFloatingCard" data-webild-section-id="HeroFloatingCard-1" data-section="home">
         <HeroFloatingCard

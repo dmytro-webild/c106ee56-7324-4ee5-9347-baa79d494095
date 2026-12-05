@@ -1,4 +1,5 @@
-export const isVideoSrc = (src?: string | null) => !!src && /\.(?:mp4|webm|mov|m4v|ogv|ogg)(?:$|[?#&])/i.test(src.trim());
+export const isVideoSrc = (src?: string | null) =>
+  !!src && (/^video:\/\//i.test(src.trim()) || /\.(?:mp4|webm|mov|m4v|ogv|ogg)(?:$|[?#&])/i.test(src.trim()));
 
 const TEMPLATES_BUCKET = "https://storage.googleapis.com/webild/default/templates/";
 
