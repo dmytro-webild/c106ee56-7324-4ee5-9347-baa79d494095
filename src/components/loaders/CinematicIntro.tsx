@@ -18,7 +18,7 @@ const INTRO_STEPS: IntroStep[] = [
     badge: "01 / Oil Application",
     title: "Golden massage oil poured slowly into warm palms",
     video: "https://videos.pexels.com/video-files/39618457/16887718_1280_720_25fps.mp4",
-    fallback: "photo://therapist pouring golden massage oil into palms close up warm candlelight",
+    fallback: "https://img.b2bpic.net/free-photo/glass-bottle-with-care-oil-stylish-cosmetic-product_169016-69415.jpg",
     duration: 2200,
   },
   {
@@ -26,7 +26,7 @@ const INTRO_STEPS: IntroStep[] = [
     badge: "02 / Rubbing Palms",
     title: "Hands rubbing together to warm the aromatherapy oil",
     video: "https://videos.pexels.com/video-files/39618457/16887718_1280_720_25fps.mp4",
-    fallback: "photo://therapist hands rubbing massage oil warm palms close up",
+    fallback: "https://img.b2bpic.net/free-photo/close-up-masseuse-salon_23-2148531242.jpg",
     duration: 2200,
   },
   {
@@ -34,7 +34,7 @@ const INTRO_STEPS: IntroStep[] = [
     badge: "03 / Back Massage",
     title: "Slow, smooth strokes gliding over a towel draped back",
     video: "https://videos.pexels.com/video-files/39618457/16887718_1280_720_25fps.mp4",
-    fallback: "photo://therapist hands gliding on client back massage towel",
+    fallback: "https://img.b2bpic.net/free-photo/high-angle-man-relaxing-spa_23-2150911778.jpg",
     duration: 2200,
   },
   {
